@@ -1,0 +1,50 @@
+[
+  {
+    "id": "todo-001",
+    "title": "Generate one LinkedIn post on AI in HR trend",
+    "status": "completed",
+    "completed_at": "2026-03-21T14:45:00Z",
+    "output_file": "outputs/2026-03-21-linkedin-post-001.md",
+    "summary": "Draft post on AI in HR as a delegation/accountability problem; saved with hooks, hashtags, and voice alignment note."
+  },
+  {
+    "id": "todo-002",
+    "title": "Generate one longer article draft on technology changing work",
+    "status": "completed",
+    "completed_at": "2026-03-21T12:13:10Z",
+    "output_file": "outputs/2026-03-21-todo-002-article.md",
+    "summary": "Generated article draft via run_next_task.py → outputs/2026-03-21-todo-002-article.md"
+  },
+  {
+    "id": "todo-003",
+    "title": "Summarize tone rules into reusable writing constraints",
+    "status": "completed",
+    "completed_at": "2026-03-21T12:15:05Z",
+    "output_file": "outputs/2026-03-21-todo-003-writing-constraints.md",
+    "summary": "Generated tone draft via run_next_task.py → outputs/2026-03-21-todo-003-writing-constraints.md"
+  },
+  {
+    "id": "linkedin-20260321-001",
+    "title": "Generate one LinkedIn post on why AI in HR needs human accountability",
+    "status": "completed",
+    "completed_at": "2026-03-21T12:34:10Z",
+    "output_file": "outputs/2026-03-21-linkedin-20260321-001-linkedin-post.md",
+    "summary": "Generated post draft via run_next_task.py → outputs/2026-03-21-linkedin-20260321-001-linkedin-post.md"
+  },
+  {
+    "id": "linkedin-20260321-002",
+    "title": "Generate one LinkedIn post on how HR should pilot AI before scaling it",
+    "status": "completed",
+    "completed_at": "2026-03-22T05:08:23Z",
+    "output_file": "outputs/2026-03-22-linkedin-20260321-002-linkedin-post.md",
+    "summary": "Generated post draft via run_next_task.py → outputs/2026-03-22-linkedin-20260321-002-linkedin-post.md"
+  },
+  {
+    "id": "linkedin-20260321-003",
+    "title": "Generate one article on what leaders get wrong about AI at work",
+    "status": "completed",
+    "completed_at": "2026-03-23T05:02:58Z",
+    "output_file": "outputs/2026-03-23-linkedin-20260321-003-article.md",
+    "summary": "Generated article draft via run_next_task.py → outputs/2026-03-23-linkedin-20260321-003-article.md"
+  }
+]

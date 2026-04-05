@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "6c29badb24b7159a",
+      "project_id": "career-docs-engine",
+      "source": "qa_review",
+      "pattern_key": "delivery_logged",
+      "title": "Delivery possibly logged in tasks_done.json (heuristic)",
+      "detail": "No recent tasks_done reference to this filename (may be OK).",
+      "severity": "low",
+      "first_seen": "2026-03-29T12:33:04Z",
+      "last_seen": "2026-03-29T12:33:04Z",
+      "occurrence_count": 2,
+      "artifact": "/Users/ralstonvaz/.openclaw/workspace/projects/career-docs-engine/outputs/cover_letter_20260322_162813.md"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "tests": [
+    {
+      "id": "reg-daily-screener-summary",
+      "description": "Daily screener summary",
+      "select": {
+        "strategy": "newest_match",
+        "name_regex": "(?i)(screener|daily|market|runner-fmp-todo)",
+        "path_glob": "*.md"
+      },
+      "expect": { "min_bytes": 120, "max_placeholder_hits": 1 }
+    },
+    {
+      "id": "reg-deep-dive-stock",
+      "description": "One deep-dive stock task",
+      "select": {
+        "strategy": "newest_match",
+        "name_regex": "(?i)sample-deep|deep|dive",
+        "path_glob": "*.md"
+      },
+      "expect": { "min_bytes": 200, "max_placeholder_hits": 0 }
+    },
+    {
+      "id": "reg-market-signals-summary",
+      "description": "One market-signals summary",
+      "select": {
+        "strategy": "newest_match",
+        "content_regex": "(?i)(market signal|breadth|regime|macro pulse|risk-on|risk-off)"
+      },
+      "expect": { "min_bytes": 150, "max_placeholder_hits": 1 }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "description": "Static regression anchors for career-docs outputs (filesystem + QA only).",
+  "tests": [
+    {
+      "id": "reg-jd-hr-technology",
+      "description": "Head of HR Technology JD — resume/cover lineage present",
+      "select": {
+        "strategy": "newest_match",
+        "content_regex": "(?i)(head of.*hr.*technolog|hr technology|chief.*hr.*tech)"
+      },
+      "expect": { "min_bytes": 200, "max_placeholder_hits": 0 }
+    },
+    {
+      "id": "reg-jd-hr-transformation-director",
+      "description": "HR Transformation Director JD",
+      "select": {
+        "strategy": "newest_match",
+        "content_regex": "(?i)(hr transformation|transformation director.*people|people transformation)"
+      },
+      "expect": { "min_bytes": 200, "max_placeholder_hits": 0 }
+    },
+    {
+      "id": "reg-jd-people-operations-lead",
+      "description": "People Operations Lead JD",
+      "select": {
+        "strategy": "newest_match",
+        "content_regex": "(?i)(people operations|people ops lead|vp people operations)"
+      },
+      "expect": { "min_bytes": 200, "max_placeholder_hits": 0 }
+    }
+  ]
+}

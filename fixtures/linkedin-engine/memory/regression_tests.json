@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "tests": [
+    {
+      "id": "reg-post-ai-in-hr",
+      "description": "One AI in HR post",
+      "select": {
+        "strategy": "newest_match",
+        "content_regex": "(?i)(\\bai\\b.*hr|hr.*\\bai\\b|artificial intelligence.*people)"
+      },
+      "expect": { "min_bytes": 150, "max_placeholder_hits": 0 }
+    },
+    {
+      "id": "reg-post-leadership",
+      "description": "One leadership post",
+      "select": {
+        "strategy": "newest_match",
+        "content_regex": "(?i)(leadership|leading teams|exec|executive)"
+      },
+      "expect": { "min_bytes": 150, "max_placeholder_hits": 0 }
+    },
+    {
+      "id": "reg-post-tech-trend",
+      "description": "One technology trend post",
+      "select": {
+        "strategy": "newest_match",
+        "content_regex": "(?i)(technology trend|tech trend|platform|automation|digital)"
+      },
+      "expect": { "min_bytes": 150, "max_placeholder_hits": 0 }
+    }
+  ]
+}

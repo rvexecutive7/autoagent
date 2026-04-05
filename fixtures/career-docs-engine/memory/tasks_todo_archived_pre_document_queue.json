@@ -1,0 +1,20 @@
+[
+  {
+    "id": "career-todo-001",
+    "title": "Create master resume profile and achievement bank",
+    "status": "pending",
+    "created": "2026-03-21"
+  },
+  {
+    "id": "career-todo-002",
+    "title": "Create first JD-tailored resume package",
+    "status": "pending",
+    "created": "2026-03-21"
+  },
+  {
+    "id": "career-todo-003",
+    "title": "Define ATS-safe European CV template rules",
+    "status": "pending",
+    "created": "2026-03-21"
+  }
+]

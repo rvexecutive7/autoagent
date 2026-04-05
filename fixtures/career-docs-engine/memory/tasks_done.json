@@ -1,0 +1,21 @@
+[
+  {
+    "id": "career-20260321-001",
+    "title": "Head of HR Technology at Acme EU",
+    "type": "package",
+    "topic": "Head of HR Technology at Acme EU",
+    "priority": "high",
+    "role_title": "Head of HR Technology",
+    "company_name": "Acme EU",
+    "jd_text": "We seek a Head of HR Technology for Acme EU. You will own the Workday roadmap, drive HR transformation across Europe, strengthen people analytics and dashboards, lead integrations and shared services, and partner with IT on security and change management. Global stakeholder management and experience with large employee populations required.",
+    "status": "completed",
+    "created_at": "2026-03-21T14:49:00Z",
+    "processed_at": "2026-03-21T14:49:01Z",
+    "generator_exit_code": 0,
+    "run_report_path": "/Users/ralstonvaz/.openclaw/workspace/projects/career-docs-engine/outputs/2026-03-21-career-runner-career-20260321-001.md",
+    "created_files": [
+      "/Users/ralstonvaz/.openclaw/workspace/projects/career-docs-engine/outputs/resume_20260321_144901.md",
+      "/Users/ralstonvaz/.openclaw/workspace/projects/career-docs-engine/outputs/cover_letter_20260321_144901.md"
+    ]
+  }
+]

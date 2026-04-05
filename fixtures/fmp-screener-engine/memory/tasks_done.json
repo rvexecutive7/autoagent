@@ -1,0 +1,150 @@
+[
+  {
+    "id": "fmp-todo-001",
+    "title": "Run daily screener and generate top 5 stock insights",
+    "status": "completed",
+    "completed_at": "2026-03-21T12:45:54Z",
+    "output_file": "outputs/2026-03-21-fmp-runner-fmp-todo-001.md",
+    "summary": "fmp run_next_task: mode=run, exit=1, report=outputs/2026-03-21-fmp-runner-fmp-todo-001.md"
+  },
+  {
+    "id": "fmp-todo-002",
+    "title": "Analyze one stock deeply with bull/bear case",
+    "status": "completed",
+    "completed_at": "2026-03-21T12:58:01Z",
+    "output_file": "outputs/2026-03-21-fmp-runner-fmp-todo-002.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, report=outputs/2026-03-21-fmp-runner-fmp-todo-002.md"
+  },
+  {
+    "id": "fmp-todo-003",
+    "title": "Generate summary of today's market signals",
+    "status": "completed",
+    "completed_at": "2026-03-21T13:08:31Z",
+    "output_file": "outputs/2026-03-21-fmp-runner-fmp-todo-003.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-21-fmp-runner-fmp-todo-003.md"
+  },
+  {
+    "id": "fmp-20260321-001",
+    "title": "Run daily screener and generate top 5 stock insights",
+    "status": "completed",
+    "completed_at": "2026-03-21T13:23:47Z",
+    "output_file": "outputs/2026-03-21-fmp-runner-fmp-20260321-001.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-21-fmp-runner-fmp-20260321-001.md"
+  },
+  {
+    "id": "fmp-todo-sample-deep",
+    "title": "Analyze one stock deeply with bull/bear case",
+    "status": "completed",
+    "completed_at": "2026-03-21T13:31:05Z",
+    "output_file": "outputs/2026-03-21-fmp-runner-fmp-todo-sample-deep.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-21-fmp-runner-fmp-todo-sample-deep.md"
+  },
+  {
+    "id": "fmp-todo-001",
+    "title": "Run daily screener and generate top 5 stock insights",
+    "status": "completed",
+    "completed_at": "2026-03-21T13:37:59Z",
+    "output_file": "outputs/2026-03-21-fmp-runner-fmp-todo-001.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-21-fmp-runner-fmp-todo-001.md"
+  },
+  {
+    "id": "fmp-todo-002",
+    "title": "Analyze one stock deeply with bull/bear case",
+    "status": "completed",
+    "completed_at": "2026-03-21T23:50:12Z",
+    "output_file": "outputs/2026-03-21-fmp-runner-fmp-todo-002.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-21-fmp-runner-fmp-todo-002.md"
+  },
+  {
+    "id": "fmp-todo-003",
+    "title": "Generate summary of today's market signals",
+    "status": "completed",
+    "completed_at": "2026-03-22T22:47:41Z",
+    "output_file": "outputs/2026-03-22-fmp-runner-fmp-todo-003.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-22-fmp-runner-fmp-todo-003.md"
+  },
+  {
+    "id": "fmp-todo-sample-deep-1",
+    "title": "Analyze one stock deeply with bull/bear case",
+    "status": "completed",
+    "completed_at": "2026-03-23T23:01:42Z",
+    "output_file": "outputs/2026-03-23-fmp-runner-fmp-todo-sample-deep-1.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-23-fmp-runner-fmp-todo-sample-deep-1.md"
+  },
+  {
+    "id": "fmp-todo-sample-deep-2",
+    "title": "Analyze one stock deeply with bull/bear case",
+    "status": "completed",
+    "completed_at": "2026-03-24T23:32:49Z",
+    "output_file": "outputs/2026-03-24-fmp-runner-fmp-todo-sample-deep-2.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-24-fmp-runner-fmp-todo-sample-deep-2.md"
+  },
+  {
+    "id": "fmp-todo-sample-deep-3",
+    "title": "Analyze one stock deeply with bull/bear case",
+    "status": "completed",
+    "completed_at": "2026-03-25T23:55:06Z",
+    "output_file": "outputs/2026-03-25-fmp-runner-fmp-todo-sample-deep-3.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-25-fmp-runner-fmp-todo-sample-deep-3.md"
+  },
+  {
+    "id": "fmp-todo-sample-deep-4",
+    "title": "Analyze one stock deeply with bull/bear case",
+    "status": "completed",
+    "completed_at": "2026-03-26T23:48:14Z",
+    "output_file": "outputs/2026-03-26-fmp-runner-fmp-todo-sample-deep-4.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-26-fmp-runner-fmp-todo-sample-deep-4.md"
+  },
+  {
+    "id": "fmp-todo-sample-deep-5",
+    "title": "Analyze one stock deeply with bull/bear case",
+    "status": "completed",
+    "completed_at": "2026-03-27T23:44:00Z",
+    "output_file": "outputs/2026-03-27-fmp-runner-fmp-todo-sample-deep-5.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-27-fmp-runner-fmp-todo-sample-deep-5.md"
+  },
+  {
+    "id": "fmp-todo-sample-deep-6",
+    "title": "Analyze one stock deeply with bull/bear case",
+    "status": "completed",
+    "completed_at": "2026-03-28T23:46:53Z",
+    "output_file": "outputs/2026-03-28-fmp-runner-fmp-todo-sample-deep-6.md",
+    "summary": "fmp run_next_task: mode=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-28-fmp-runner-fmp-todo-sample-deep-6.md"
+  },
+  {
+    "id": "fmp-20260329-001",
+    "task_text": "analyze NVDA",
+    "source": "test_cli",
+    "status": "completed",
+    "completed_at": "2026-03-29T16:30:45Z",
+    "output_file": "outputs/2026-03-29-fmp-runner-fmp-20260329-001.md",
+    "summary": "fmp run_next_task: classify=analyze_ticker, exec=skip, exit=-1, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-29-fmp-runner-fmp-20260329-001.md"
+  },
+  {
+    "id": "fmp-20260329-002",
+    "task_text": "run daily report",
+    "source": "test_cli",
+    "status": "completed",
+    "completed_at": "2026-03-29T16:34:10Z",
+    "output_file": "outputs/2026-03-29-fmp-runner-fmp-20260329-002.md",
+    "summary": "fmp run_next_task: classify=daily_report, exec=run, exit=0, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-29-fmp-runner-fmp-20260329-002.md"
+  },
+  {
+    "id": "fmp-20260329-003",
+    "task_text": "analyze TEST",
+    "source": "telegram",
+    "status": "completed",
+    "completed_at": "2026-03-29T16:46:53Z",
+    "output_file": "outputs/2026-03-29-fmp-runner-fmp-20260329-003.md",
+    "summary": "fmp run_next_task: classify=analyze_ticker, exec=skip, exit=-1, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-29-fmp-runner-fmp-20260329-003.md"
+  },
+  {
+    "id": "fmp-20260329-004",
+    "task_text": "analyze AAPL",
+    "source": "telegram",
+    "status": "completed",
+    "completed_at": "2026-03-29T21:20:52Z",
+    "output_file": "outputs/2026-03-29-fmp-runner-fmp-20260329-004.md",
+    "summary": "fmp run_next_task: classify=analyze_ticker, exec=skip, exit=-1, python=/Users/ralstonvaz/Desktop/fmp-screener/.venv/bin/python, requests_test=ok, primary_outputs=out/latest_results.json,out/latest_results.md,out/dcf_results.json,out/dcf_results.md, report=outputs/2026-03-29-fmp-runner-fmp-20260329-004.md"
+  }
+]

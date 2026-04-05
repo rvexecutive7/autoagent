@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "12e09a9586e4f42a",
+      "project_id": "fmp-screener-engine",
+      "source": "qa_review",
+      "pattern_key": "placeholders",
+      "title": "Placeholders absent",
+      "detail": "(?i)\\b(todo|tbd|fixme)\\b",
+      "severity": "high",
+      "first_seen": "2026-03-29T12:33:04Z",
+      "last_seen": "2026-03-29T12:33:04Z",
+      "occurrence_count": 1,
+      "artifact": "/Users/ralstonvaz/.openclaw/workspace/projects/fmp-screener-engine/outputs/2026-03-28-fmp-runner-fmp-todo-sample-deep-6.md"
+    },
+    {
+      "id": "9a2299d1b270980f",
+      "project_id": "fmp-screener-engine",
+      "source": "qa_review",
+      "pattern_key": "duplicate_lines",
+      "title": "No long duplicate lines",
+      "detail": "5 duplicate(s)",
+      "severity": "medium",
+      "first_seen": "2026-03-29T12:33:04Z",
+      "last_seen": "2026-03-29T12:33:04Z",
+      "occurrence_count": 1,
+      "artifact": "/Users/ralstonvaz/.openclaw/workspace/projects/fmp-screener-engine/outputs/2026-03-28-fmp-runner-fmp-todo-sample-deep-6.md"
+    }
+  ]
+}
